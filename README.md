@@ -4,12 +4,14 @@
 
 What are 6 analytical questions you can ask about this dataset?
 
-	1. What have we researched in the past and what impact did it have on our bottomline?
-	2. What questions are we most interested in asking with our data?
-	3. What performance goals are correlated with the research we are conducting?
-	4. What outcomes are we looking to uncover through our analysis? What are the expected outcomes? 
-	5. What goals will out data strive to achieve?
-	6. Where is the data derived from ? (time of the year, days of the week, which season, who are the subjects studied, which store locations were surveyed, etc.) 
+1. What questions are we most interested in asking with our data?
+1. What have we researched in the past and what impact did it have on our bottomline?
+1. What performance goals are correlated with the research we are conducting?
+1. What outcomes are we looking to uncover through our analysis? What are the expected outcomes? 
+1. What goals will out data strive to achieve?
+1. How often does this data update?
+1. What sources/ companie(s) are used to source the data.
+1. What is the back(ground of the data?time of the year, days of the week, which season, who are the subjects studied, which store locations were surveyed, etc.) 
 
 --
 Additional questions: 
